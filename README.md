@@ -1,38 +1,36 @@
-<img src="https://raw.githubusercontent.com/Asmaa-zaher/hr-salary-analytics-excel/main/assets/header.svg" width="100%" alt="hr-salary-analytics-excel - animated header" />
+<img src="https://raw.githubusercontent.com/Asmaa-zaher/hr-salary-analytics-excel/design-preview/assets/header.svg" width="100%" alt="HR analytics network header" />
 
-<div align="center">
+<img src="https://raw.githubusercontent.com/Asmaa-zaher/hr-salary-analytics-excel/design-preview/assets/divider.svg" width="100%" alt="" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=A78BFA&center=true&vCenter=true&width=560&lines=1.31M+total+salary;Employee+metrics+by+department;Salary+distribution;Performance+and+experience+by+location)](https://github.com/Asmaa-zaher/hr-salary-analytics-excel)
-
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-
-</div>
-
-## 👥 The org
+## ◉ Overview — head office
 
 A workforce dashboard tracking **1.31M in total salary** and employee metrics across departments, including salary distribution, average performance and experience by location.
 
-<img src="https://raw.githubusercontent.com/Asmaa-zaher/hr-salary-analytics-excel/main/assets/divider.svg" width="100%" alt="" />
+<img src="https://raw.githubusercontent.com/Asmaa-zaher/hr-salary-analytics-excel/design-preview/assets/divider.svg" width="100%" alt="" />
 
-## 🧱 What I built
+## ├─ What I built — the departments
 
-- Power Query
-- Power Pivot data model
-- Pivot Tables
-- Advanced functions
-- Slicers
+- ├─ Power Query
+- ├─ Power Pivot data model
+- ├─ Pivot Tables
+- ├─ Advanced functions
+- └─ Slicers
 
-## 🗂️ People toolkit
+<img src="https://raw.githubusercontent.com/Asmaa-zaher/hr-salary-analytics-excel/design-preview/assets/divider.svg" width="100%" alt="" />
 
-`Excel` `Power Query` `Power Pivot` `Pivot Tables`
+## └─ Tools and skills — the skills matrix
 
-## 🖼️ Dashboard preview
+`Excel` · `Power Query` · `Power Pivot` · `Pivot Tables`
+
+<img src="https://raw.githubusercontent.com/Asmaa-zaher/hr-salary-analytics-excel/design-preview/assets/divider.svg" width="100%" alt="" />
+
+## Dashboard preview — the org chart
 
 <!-- IMAGE PLACEHOLDER: add dashboard screenshots here once approved for public upload. -->
 > 🖼️ Dashboard images coming soon.
 
-## 👤 About the author
+<img src="https://raw.githubusercontent.com/Asmaa-zaher/hr-salary-analytics-excel/design-preview/assets/divider.svg" width="100%" alt="" />
 
-Built by [Asmaa Zaher](https://github.com/Asmaa-zaher), data analyst. More projects on my [GitHub profile](https://github.com/Asmaa-zaher).
+## About the author — the analyst node
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:a78bfa,50:2c5364,100:0f2027&height=80&section=footer" width="100%" alt="" />
+Built by [Asmaa Zaher](https://github.com/Asmaa-zaher), data analyst. More projects on her [GitHub profile](https://github.com/Asmaa-zaher).
