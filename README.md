@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:2c5364,100:f2c811&height=160&section=header&text=HR+%26+Salary+Analytics+Dashboard&fontSize=30&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Excel+Project&descAlignY=60&descSize=16" width="100%" alt="HR & Salary Analytics Dashboard" />
+<img src="https://raw.githubusercontent.com/Asmaa-zaher/hr-salary-analytics-excel/main/assets/banner.svg" width="100%" alt="hr-salary-analytics-excel - animated banner" />
 
 <div align="center">
 
