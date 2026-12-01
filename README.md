@@ -1,24 +1,20 @@
-<img src="https://raw.githubusercontent.com/Asmaa-zaher/hr-salary-analytics-excel/main/assets/banner.svg" width="100%" alt="hr-salary-analytics-excel - animated banner" />
+<img src="https://raw.githubusercontent.com/Asmaa-zaher/hr-salary-analytics-excel/main/assets/header.svg" width="100%" alt="hr-salary-analytics-excel - animated header" />
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=2C5364&center=true&vCenter=true&width=560&lines=1.31M+total+salary;Employee+metrics+by+department;Salary+distribution;Performance+and+experience+by+location)](https://github.com/Asmaa-zaher/hr-salary-analytics-excel)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=A78BFA&center=true&vCenter=true&width=560&lines=1.31M+total+salary;Employee+metrics+by+department;Salary+distribution;Performance+and+experience+by+location)](https://github.com/Asmaa-zaher/hr-salary-analytics-excel)
 
 ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
 
 </div>
 
-## Overview
+## 👥 The org
 
 A workforce dashboard tracking **1.31M in total salary** and employee metrics across departments, including salary distribution, average performance and experience by location.
 
-## Headline numbers
+<img src="https://raw.githubusercontent.com/Asmaa-zaher/hr-salary-analytics-excel/main/assets/divider.svg" width="100%" alt="" />
 
-| Total salary |
-|---|
-| **1.31M** |
-
-## What I built
+## 🧱 What I built
 
 - Power Query
 - Power Pivot data model
@@ -26,17 +22,17 @@ A workforce dashboard tracking **1.31M in total salary** and employee metrics ac
 - Advanced functions
 - Slicers
 
-## Tools and skills
+## 🗂️ People toolkit
 
-Excel, Power Query, Power Pivot, Pivot Tables
+`Excel` `Power Query` `Power Pivot` `Pivot Tables`
 
-## Dashboard preview
+## 🖼️ Dashboard preview
 
 <!-- IMAGE PLACEHOLDER: add dashboard screenshots here once approved for public upload. -->
 > 🖼️ Dashboard images coming soon.
 
-## About the author
+## 👤 About the author
 
 Built by [Asmaa Zaher](https://github.com/Asmaa-zaher), data analyst. More projects on my [GitHub profile](https://github.com/Asmaa-zaher).
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:f2c811,50:2c5364,100:0f2027&height=80&section=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:a78bfa,50:2c5364,100:0f2027&height=80&section=footer" width="100%" alt="" />
