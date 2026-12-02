@@ -26,8 +26,13 @@ A workforce dashboard tracking **1.31M in total salary** and employee metrics ac
 
 ## Dashboard preview — the org chart
 
-<!-- IMAGE PLACEHOLDER: add dashboard screenshots here once approved for public upload. -->
-> 🖼️ Dashboard images coming soon.
+<p align="center">
+  <img src="images/dashboard-1-employee-performance.jpg" alt="HR employee and performance overview" width="92%" />
+</p>
+
+<p align="center">
+  <img src="images/dashboard-2-salary-workforce.jpg" alt="HR salary and workforce distribution" width="92%" />
+</p>
 
 <img src="https://raw.githubusercontent.com/Asmaa-zaher/hr-salary-analytics-excel/design-preview/assets/divider.svg" width="100%" alt="" />
 
